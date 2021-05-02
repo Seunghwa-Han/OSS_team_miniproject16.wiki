@@ -10,4 +10,4 @@
 
 - 카카오톡 연락처 
 
-#### 2. [project 설계]()
+#### 2. [project 설계](https://github.com/Seunghwa-Han/OSS_team_miniproject16/wiki/%EC%84%A4%EA%B3%84.md)
