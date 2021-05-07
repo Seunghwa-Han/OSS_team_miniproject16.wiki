@@ -6,8 +6,6 @@
 
 #### 1. [project 주제](https://github.com/Seunghwa-Han/OSS_team_miniproject16/wiki/%EC%A3%BC%EC%A0%9C.md)
 
-- 카카오톡 연락처 
-
 #### 2. [project 설계](https://github.com/Seunghwa-Han/OSS_team_miniproject16/wiki/%EC%84%A4%EA%B3%84.md)
 
 #### 3. [협업 일지](https://github.com/Seunghwa-Han/OSS_team_miniproject16/wiki/%ED%98%91%EC%97%85-%EC%9D%BC%EC%A7%80)
